@@ -8,14 +8,14 @@
 <meta name="description" content="uoffee is a coffee machine going into the back of a blue and pink 2005 Subaru Impreza WRX. Follow the build and see where the car will be next.">
 
 <meta property="og:type" content="website"><meta property="og:site_name" content="uoffee"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://uoffee.com/"><meta property="og:title" content="uoffee: coffee from the back of a Subaru Impreza WRX"><meta property="og:description" content="uoffee is a coffee machine going into the back of a blue and pink 2005 Subaru Impreza WRX. Follow the build and see where the car will be next."><meta property="og:image" content="https://uoffee.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A chrome cup of coffee on a blue background"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/uoffee-preview/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/uoffee-preview/apple-touch-icon.png">
-<link rel="stylesheet" href="/uoffee-preview/site.css?v=3">
+<link rel="icon" href="/uoffee-preview/icon.svg?v=4" type="image/svg+xml"><link rel="apple-touch-icon" href="/uoffee-preview/apple-touch-icon.png">
+<link rel="stylesheet" href="/uoffee-preview/site.css?v=4">
 
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to the main content</a>
 <header class="top wrap">
-<a class="logo" href="/uoffee-preview/" aria-label="uoffee home">uoffee.</a>
+<a class="logo" href="/uoffee-preview/"><svg class="sq" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M0 0H100V100H0ZM21 21V50a29 29 0 0 0 58 0V21H60V50a10 10 0 0 1-20 0V21Z"/></svg><span><i class="vh">u</i>offee</span></a>
 <nav aria-label="Main"><a href="#story">Our story</a><a href="#build">The build</a><a href="#next">Where next</a><a class="btn" href="#subscribe">Subscribe</a></nav>
 </header>
 <main id="main">
@@ -26,7 +26,10 @@
 </section>
 <section class="two">
 <div class="tile car" id="story"><img src="/uoffee-preview/img/cups-row.jpg" width="2000" height="1500" alt="A row of chrome coffee cups on a purple background"><div><h2>Our story</h2><p>It started as a little idea: put a coffee machine in the back of my Subaru. The car came first, in a livery I designed myself, inspired by Japan’s GT300 race cars.</p></div></div>
-<div class="tile silver"><img src="/uoffee-preview/img/cup-silver.jpg?v=3" width="1700" height="1700" loading="lazy" alt="A chrome cup shaped like the letter u"><div><h2>The u is the cup</h2><p>uoffee is the word coffee with its c turned to face up.</p></div></div>
+</section>
+<section class="band" id="name"><img src="/uoffee-preview/img/cup-band.jpg" width="3200" height="1800" alt="" loading="lazy">
+<div><h2>Turn the u and it’s coffee</h2><p id="turn">Tap the logo to turn it.</p></div>
+<button type="button" class="big" aria-pressed="false" aria-describedby="turn"><svg class="sq" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M0 0H100V100H0ZM21 21V50a29 29 0 0 0 58 0V21H60V50a10 10 0 0 1-20 0V21Z"/></svg><span><i class="vh">u</i>offee</span></button>
 </section>
 <section class="build" id="build">
 <h2>The build</h2>
@@ -43,9 +46,13 @@
 </section>
 </main>
 <footer class="wrap">
-<a class="logo" href="/uoffee-preview/" aria-label="uoffee home">uoffee.</a>
+<a class="logo" href="/uoffee-preview/"><svg class="sq" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M0 0H100V100H0ZM21 21V50a29 29 0 0 0 58 0V21H60V50a10 10 0 0 1-20 0V21Z"/></svg><span><i class="vh">u</i>offee</span></a>
 <nav aria-label="Footer"><a href="#story">Our story</a><a href="#build">The build</a><a href="#next">Where next</a><a href="/uoffee-preview/privacy/">Privacy and cookies</a><a href="/uoffee-preview/terms/">Terms, images and AI</a><a href="/uoffee-preview/accessibility/">Accessibility</a></nav>
 <p>Last updated 25 December 2026</p>
 </footer>
+<script>
+(function(){var b=document.querySelector('.big');b.addEventListener('click',function(){b.classList.remove('play');b.setAttribute('aria-pressed',b.classList.toggle('on'))});
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){b.classList.add('play');o.disconnect()}},{threshold:.7});o.observe(b)}})();
+</script>
 </body>
 </html>
