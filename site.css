@@ -94,3 +94,10 @@ footer p{font-size:15px}
 .end .next{position:relative}
 .sym{position:absolute;right:max(var(--gap),env(safe-area-inset-right));top:var(--gap);height:min(46%,230px);fill:#fff}
 @media(max-width:374px){.logo .wm{width:122px}}
+.doc .toc{margin-top:32px;padding:22px 24px 16px;background:var(--silver)}
+.doc .toc h2{margin:0 0 6px}
+.toc ol{padding-left:1.5em;column-gap:32px}
+.toc li a{min-height:44px}
+.doc section h2{scroll-margin-top:24px}
+@media(min-width:600px){.toc ol{columns:2}}
+.doc section li a{padding-block:12px}
