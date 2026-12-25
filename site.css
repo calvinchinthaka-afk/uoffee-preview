@@ -1,0 +1,72 @@
+:root{--paper:#f5f4f7;--ink:#15122b;--blue:#2027b4;--pink:#f23a92;--purple:#4a2a8a;--mist:#e2e0ea;--gap:clamp(16px,2vw,28px);--space:clamp(56px,9vw,140px);--serif:Georgia,"Noto Serif","Times New Roman",serif;--sans:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--sans)}
+h1,h2,h3,.logo,.lead{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.12;text-wrap:balance}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:10px;z-index:9;background:#fff;padding:12px}
+.wrap{padding-inline:max(var(--gap),env(safe-area-inset-left))}
+.top{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;align-items:center;justify-content:space-between;padding-block:8px}
+.logo{font-size:30px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600;font-size:16px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.top nav{display:flex;gap:clamp(16px,2.6vw,36px)}
+.top nav .btn{background:var(--pink);padding:0 20px;border-radius:22px}
+.top nav .btn:hover{background:#ff62aa;text-decoration:none}
+.hero{position:relative;margin-inline:max(var(--gap),env(safe-area-inset-left));overflow:hidden;background:var(--ink)}
+.hero img{height:min(84vh,820px);min-height:300px;object-fit:cover;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(12,9,32,.86))}
+.hero div{position:absolute;z-index:1;inset:auto 0 0;padding:clamp(18px,3vw,44px);color:#fff}
+.hero h1{font-size:clamp(36px,6.4vw,92px);max-width:13ch}
+.hero p{margin-top:12px;font-size:18px;max-width:44ch}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:var(--gap);padding-block:var(--space)}
+.row>h2,.build>h2{font-size:22px}
+.lead{font-size:clamp(27px,3.6vw,50px);max-width:22ch}
+.copy{max-width:58ch;margin-top:24px}
+.copy p+p{margin-top:1em}
+.name{background:var(--blue);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,4vw,56px);padding-block:clamp(48px,7vw,100px)}
+.name svg{width:min(100%,400px);height:auto;justify-self:center}
+.name h2{font-size:clamp(34px,5vw,68px)}
+.name p{margin-top:18px;max-width:40ch;font-size:18px}
+.build{padding-block:var(--space)}
+.build>h2{border-top:1px solid var(--ink);padding-top:16px;margin-bottom:32px}
+.build ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.pic{aspect-ratio:4/3;object-fit:cover;margin-bottom:18px;background:var(--mist);display:grid;place-items:center}
+.pic svg{width:34%}
+.build li b{font-weight:600;color:var(--purple)}
+.build li h3{font-size:25px;margin:4px 0 8px}
+.next{background:var(--ink);color:#fff}
+.next .copy{color:#dcd9ea}
+footer{border-top:1px solid var(--ink);padding-block:28px calc(28px + env(safe-area-inset-bottom));display:grid;gap:8px}
+footer nav{display:flex;flex-wrap:wrap;column-gap:28px}
+footer p{font-size:15px}
+.doc{padding-block:clamp(32px,6vw,80px) var(--space);max-width:calc(46rem + 2*var(--gap))}
+.doc h1{font-size:clamp(36px,6vw,60px)}
+.doc h2{font-size:25px;margin:40px 0 10px}
+.doc p+p,.doc ul{margin-top:1em}
+.doc ul{padding-left:1.2em}
+.doc .date{margin-top:14px;color:var(--purple);font-weight:600}
+.doc a,.copy a{overflow-wrap:anywhere}
+@media(max-width:1199px){
+ .hero img{height:min(74vh,600px)}
+ .build ol{grid-template-columns:1fr 1fr;row-gap:40px}
+ .build li{display:grid;grid-template-columns:44% 1fr;gap:18px;align-items:start}
+ .pic{margin:0}
+}
+@media(max-width:699px){
+ .row,.name,.build ol{grid-template-columns:1fr}
+ .row{gap:18px}
+ .name svg{width:180px;justify-self:start}
+ .build ol{row-gap:28px}
+ .build li{grid-template-columns:38% 1fr}
+ .build li h3{font-size:22px}
+}
+@media(max-width:699px) and (orientation:portrait){
+ .top nav a:not(.btn){display:none}
+ .hero img{height:70vh;height:70svh;max-height:620px;object-position:50% 50%}
+}
+@media(max-width:699px) and (orientation:landscape){.top nav a{font-size:15px}.hero h1{max-width:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:374px){.hero h1{font-size:29px}.hero p{font-size:16px}}
