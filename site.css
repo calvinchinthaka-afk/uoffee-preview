@@ -65,7 +65,7 @@ footer p{font-size:15px}
  .build ol{grid-template-columns:1fr 1fr;column-gap:14px}
  .build li p{font-size:16px}
  .end>div{min-height:300px}
- .car img{object-position:62% 50%}
+ .car img{object-position:50% 50%}
 }
 @media(max-width:559px){.top nav a:not(.btn){display:none}}
 @media(orientation:landscape) and (max-height:500px){.hero h1{font-size:44px}.hero p{font-size:16px;margin-top:10px}.tile{min-height:360px}}
