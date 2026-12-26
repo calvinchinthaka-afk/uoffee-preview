@@ -102,3 +102,28 @@ footer p{font-size:15px}
 @media(min-width:600px){.toc ol{columns:2}}
 .doc section li a{padding-block:13px}
 .doc ul+p{margin-top:1em}
+.where{display:grid;grid-template-columns:3fr 2fr;padding-top:var(--seam);gap:var(--seam)}
+.map{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--blue);align-self:start}
+.map img{width:100%;height:100%;object-fit:cover}
+.pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font:700 16px/1 var(--sans)}
+.pin[hidden],.where li[hidden]{display:none}
+.drive{position:absolute;width:clamp(96px,14vw,190px);transform:translate(-50%,calc(-100% - 14px));transition:left 1.3s cubic-bezier(.6,0,.2,1),top 1.3s cubic-bezier(.6,0,.2,1);filter:drop-shadow(0 5px 5px rgba(5,6,30,.55))}
+.drive svg{display:block;width:100%;height:auto;overflow:visible}
+.map .osm{position:absolute;right:0;bottom:0;padding:3px 9px;background:var(--ink);color:#fff;font-size:14px}
+.list{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,4vw,64px) max(var(--gap),env(safe-area-inset-left))}
+.list h2{font-size:clamp(34px,4.4vw,68px)}
+.list p{margin-top:14px;font-size:18px;max-width:40ch}
+.list .ex{background:var(--ink);color:#fff;padding:10px 14px;font-size:16px}
+.list ol{list-style:none;padding:0;margin-top:20px}
+.list li{display:flex;align-items:center;gap:12px;border-top:2px solid var(--silver)}
+.list button{flex:1;min-width:0;display:flex;gap:14px;align-items:center;padding:14px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.list button b,.list button strong,.list button span span{display:block}
+.list button strong{font-size:clamp(21px,1.9vw,27px);letter-spacing:-.035em;line-height:1.15}
+.list button b{font-weight:400}
+.n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--silver)}
+.list [aria-pressed=true] .n{background:var(--blue);color:#fff}
+.list li a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px}
+.end{grid-template-columns:1fr}
+.end .sub{position:relative}
+@media(max-width:899px){.where{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.drive{transition:none}}
