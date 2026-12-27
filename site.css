@@ -127,3 +127,30 @@ footer p{font-size:15px}
 .end .sub{position:relative}
 @media(max-width:899px){.where{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.drive{transition:none}}
+
+.stage{display:grid;grid-template-columns:1fr 1fr;min-height:min(78vh,560px)}
+.stage>img{height:100%;object-fit:cover;min-height:0}
+.stage>div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,4vw,64px) max(var(--gap),env(safe-area-inset-right)) clamp(28px,4vw,64px) clamp(20px,4vw,64px);background:var(--c,var(--blue));color:var(--t,#fff)}
+.stage h1{font-size:clamp(38px,5.4vw,88px);margin:10px 0 0}
+.stage p{margin-top:16px;font-size:18px;max-width:40ch}
+.stage .crumb{margin-bottom:auto;padding-bottom:28px}
+.stage .now{font-weight:700;margin:0}
+.need{margin:var(--gap) max(var(--gap),env(safe-area-inset-left));padding:20px 24px;border:3px dashed var(--pink);max-width:52rem}
+.need h2{font-size:24px;letter-spacing:-.03em}
+.need ul{margin-top:10px;padding-left:1.2em}
+.steps{padding:clamp(28px,4vw,56px) max(var(--gap),env(safe-area-inset-left)) clamp(40px,6vw,88px)}
+.steps h2{font-size:clamp(30px,3.4vw,50px)}
+.steps ol{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:0 var(--gap)}
+.steps li a,.steps li span{display:flex;align-items:center;min-height:60px;border-top:4px solid var(--silver);font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.steps li a:hover{border-color:var(--pink)}
+.steps li span{border-color:var(--blue);color:var(--blue)}
+.build h3 a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;text-underline-offset:4px}
+.build li .h{margin:0}
+.list h1{font-size:clamp(38px,4.8vw,76px);margin-top:12px}
+.list .when{font-size:clamp(21px,1.9vw,27px);font-weight:700;letter-spacing:-.03em;line-height:1.25}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.acts a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.acts a+a{background:var(--silver);color:var(--ink)}
+@media(max-width:699px){.stage{grid-template-columns:1fr;min-height:0}.stage>img{aspect-ratio:4/3}.steps ol{grid-template-columns:1fr 1fr}}
+@media(orientation:landscape) and (max-height:500px){.stage h1{font-size:38px}}
+@media(orientation:landscape) and (max-height:340px){.hero h1{font-size:36px}.hero p{margin-top:6px;line-height:1.35}}
